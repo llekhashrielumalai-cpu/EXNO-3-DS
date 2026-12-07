@@ -46,7 +46,7 @@ print("Missing Values:", data['fare'].isnull().sum())
 print("Zero Values:", (data['fare'] == 0).sum())
 ```
 
-<img width="179" height="161" alt="image" src="https://github.com/user-attachments/assets/24fb8502-2497-4e19-b82e-43ce1ba46815" />
+
 ```
 fare_data = pd.DataFrame()
 fare_data['fare'] = data['fare']
@@ -71,7 +71,7 @@ print("\nTransformed Fare Data:")
 print(fare_data.head(10))
 ```
 
-<img width="420" height="320" alt="image" src="https://github.com/user-attachments/assets/42ae1c4b-fbe9-40c6-b3c5-37e70e50c502" />
+
 ```
 fare_data.plot(
     kind='hist',
@@ -86,12 +86,13 @@ plt.ylabel('Frequency')
 plt.show()
 ```
 
-<img width="671" height="329" alt="image" src="https://github.com/user-attachments/assets/b7345fb3-c112-412b-a111-61db75a3815a" />
 ```
 print("\nSkewness Comparison:")
 print(fare_data.skew())
 ```
-
+<img width="179" height="161" alt="image" src="https://github.com/user-attachments/assets/24fb8502-2497-4e19-b82e-43ce1ba46815" />
+<img width="420" height="320" alt="image" src="https://github.com/user-attachments/assets/42ae1c4b-fbe9-40c6-b3c5-37e70e50c502" />
+<img width="671" height="329" alt="image" src="https://github.com/user-attachments/assets/b7345fb3-c112-412b-a111-61db75a3815a" />
 <img width="141" height="99" alt="image" src="https://github.com/user-attachments/assets/fd4cde75-821f-426f-81e7-e19950c0370b" />
 
 # RESULT:
