@@ -95,7 +95,8 @@ print(fare_data.skew())
 <img width="420" height="320" alt="image" src="https://github.com/user-attachments/assets/42ae1c4b-fbe9-40c6-b3c5-37e70e50c502" />
 <img width="671" height="329" alt="image" src="https://github.com/user-attachments/assets/b7345fb3-c112-412b-a111-61db75a3815a" />
 <img width="141" height="99" alt="image" src="https://github.com/user-attachments/assets/fd4cde75-821f-426f-81e7-e19950c0370b" />
-# FEATURE TRANSFORMATION
+
+## FEATURE TRANSFORMATION
 ```
 import pandas as pd
 import seaborn as sns
