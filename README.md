@@ -135,6 +135,7 @@ encoded_data.to_csv('titanic_encoded.csv', index=False)
 
 print("\nEncoded Dataset Saved Successfully!")
 ```
+
 <img width="314" height="36" alt="image" src="https://github.com/user-attachments/assets/b8e3745c-7e73-4141-911a-aaa970d337f1" />
 
 # RESULT:
